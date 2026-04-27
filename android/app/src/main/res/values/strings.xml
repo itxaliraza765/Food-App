@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Food App</string>
+    <string name="facebook_app_id">34942700242042221</string>
+    <string name="fb_login_protocol_scheme">fb34942700242042221</string>
+    <string name="facebook_client_token">26ab7c8db6733fde6014f8af3766d006</string>
+</resources>

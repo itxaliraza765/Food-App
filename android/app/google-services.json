@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "444492466609",
+    "project_id": "food-app-8a6f7",
+    "storage_bucket": "food-app-8a6f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444492466609:android:d3a5a05d702c3efd571590",
+        "android_client_info": {
+          "package_name": "com.example.food_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444492466609-oeiefi41b9fkirbihd96npdbqunfsmru.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.food_app",
+            "certificate_hash": "a4720f55c606eb02bc77947bdd68da60e963f4ea"
+          }
+        },
+        {
+          "client_id": "444492466609-hobsnjl3cpskh4ueek1eruob30ufli91.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAW_lUJvb-jKKdMu_pPwjvl93oKz2gxlP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444492466609-hobsnjl3cpskh4ueek1eruob30ufli91.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "444492466609-jfll4537mehu3pmsvjol23tq1r6n38qp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.foodApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
